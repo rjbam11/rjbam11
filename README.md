@@ -5,7 +5,7 @@
 
 I’m looking for a cybersecurity internship or entry-level role in security analysis, application security, or risk assessment. I’m especially interested in how teams decide which security alerts need attention and how they explain those decisions.
 
-## Current work
+## [Senior capstone · AI-assisted review of Java security alerts](https://github.com/rjbam11/llm-sast-triage)
 
 **Can language models help reviewers spot false positives in Java security alerts?**
 
@@ -19,7 +19,7 @@ This project compares source code with examples of known software weaknesses fro
 
 ### [Doppelgänger Probability Simulator](https://github.com/rjbam11/Doppelganger-Simulator)
 
-How does the chance of finding a look-alike pair change as a group grows? I used Python to simulate populations and compared Monte Carlo results with predictions based on the birthday problem.
+How does the chance of finding a look-alike pair change as a group grows? In my Python simulation, 77 of 250 groups of 100,000 people contained a matching pair. The simulated rate of 30.80% was close to the birthday problem estimate of 29.33%.
 
 ## Beyond the code
 
